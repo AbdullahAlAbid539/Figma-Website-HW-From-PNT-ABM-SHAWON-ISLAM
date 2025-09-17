@@ -1,0 +1,83 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+/* This Is Heading Of This web page */
+
+.main_div{
+    display: flex;
+    max-width: 1440px;
+    text-align: center;
+}
+
+/* This Is Left Side CSS of the Heading */
+
+.main_div .menu_div{
+    width: 40%;
+    margin-top: 31px;
+}
+.main_div .menu_div ul{
+    text-decoration: none;
+    list-style: none;
+    display: flex;
+    gap: 50px;
+    margin-left: 75px;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+}
+.main_div .menu_div ul a{
+    text-decoration: none;
+    color: #191619;
+    display: inline-block;
+}
+
+/* THIS IS LOGO CSS OF THIS MENU BAR */
+
+.main_div .logo_div{
+    width: 20%;
+    margin-top: 31px;
+    margin-right: 50px;
+}
+
+
+/* THIS IS 2ND MENU CSS INCLUDING BUTTON */
+
+.main_div .btn_div{
+    width: 40%;
+}
+
+.main_div .btn_div ul{
+    text-decoration: none;
+    list-style: none;
+    display: flex;
+    gap: 50px;
+    margin-right: 75px;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.main_div .btn_div ul a{
+    text-decoration: none;
+    color: #191619;
+    display: inline-block;
+    margin-top: 31px;
+}
+
+    /* This is the button css menu  */
+
+    
+.main_div .btn_div ul .a_btn{
+    text-decoration: none;
+    color: #0CBBC7;
+    display: inline-block;
+    text-align: center;
+    border: 1px solid #0CBBC7;
+    gap: 10px;
+    padding: 10px 50px;
+    margin-top: 20px;
+}
+.main_div .btn_div ul .a_btn:hover{
+    border: 1.5px solid #0CBBC7;
+}
