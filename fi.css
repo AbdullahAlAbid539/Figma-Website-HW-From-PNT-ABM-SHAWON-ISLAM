@@ -250,4 +250,492 @@
     margin-bottom: 100px;
 }
 
+
+/* THIS IS AWARD SECTION AREA CSS */
+
+.award{
+    text-align: center;
+    border-bottom: 1px solid gainsboro;
+    max-width: 1440px;
+}
+.award h3 span{
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    padding: 6px 10px;
+    background-color: #EFFEFF;
+    color: #0CBBC7;
+    border-radius: 60px;
+}
+
+.award h1{
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 28px;
+    font-weight: 400;
+    padding: 10px;
+}
+.aw_main{
+    display: flex;
+    max-width: 1440px;
+    gap: 100px;
+    flex-wrap: wrap;
+    margin-left: 250px;
+    padding-bottom: 20px;
+}
+
+/* THIS IS BUILT AREA CSS */
+
+.built{
+    margin-top: 100px;
+    max-width: 1440px;
+}
+
+.built h3 span{
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    padding: 6px 10px;
+    background-color: #EFFEFF;
+    color: #0CBBC7;
+    border-radius: 60px;
+}
+.built h3{
+    text-align: center;
+}
+
+.built h1{
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 28px;
+    font-weight: 400;
+    color: #000000;
+    padding: 10px;
+    text-align: center;
+}
+
+
+.built .bui_ul ul{
+    list-style: none;
+    display: flex;
+    gap: 145px;
+    margin-left: 275px;
+}
+
+.built .bui_ul ul a{
+    text-decoration: none;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: #676767;
+    display: inline-block;
+    margin-top: 25px;
+    margin-bottom: 50px;
+}
+
+.built .bui_ul ul a:hover{
+    color: #0CBBC7;
+    border-bottom: 3px solid #0CBBC7;
+    border-width: 0 auto;
+    padding-bottom: 5px;
+}
+
+.built .bui_ban{
+    max-width: 1440px;
+    height: 411px;
+    background-image: url(pic/bui\ bg.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+}
+
+/* THIS IS BUILT IN RIGHT SECTION CSS AREA */
+
+.built .bui_ban .ite1{
+    width: 50%;
+    text-align: center;
+}
+
+
+.built .bui_ban .ite1 .ite_h1{
+    color: #000000;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 28px;
+    font-weight: 600;
+    text-align: left;
+    margin-left: 65px;
+    margin-top: 50px;
+}
+.built .bui_ban .ite1 h2{
+    color: #000000;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    padding: 20px;
+    margin-left: 57px;
+    text-align: left;
+}
+.built .bui_ban .ite1 p{
+    color: #676767;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    text-align: left;
+    width: 360px;
+    margin-left: 75px;
+}
+
+.built .bui_ban .ite1 a{
+    text-decoration: none;
+    color: #FFFFFF;
+    padding: 14px 20px;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    background-color: #0CBBC7;
+    display: inline-block;
+    margin-top: 30px;
+    margin-left: -95px;
+}
+
+/* THIS IS BUILT IN LEFT IMAGE SECTION */
+
+.built .bui_ban .ite2{
+    width: 50%;
+    margin: 62px auto;
+    margin-left: 200px;
+    margin-right: 247px;
+}
+
+
+/* THIS IS TESTIMONIAL SECTION AREA CSS */
+
+.tes_main{
+    display: flex;
+    width: 1140px;
+    margin-top: 100px;
+    border-bottom: 1px solid gainsboro;
+}
+
+.tes_main .left{
+    width: 50%;
+    margin-top: 80px;
+    margin-left: 150px;
+    margin-bottom: 100px;
+}
+
+.tes_main .left h2 span{
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    color: #0CBBC7;
+    background-color: #EFFEFF;
+    padding: 6px 10px;
+    border-radius: 60px;
+}
+.tes_main .left h1{
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 28px;
+    font-weight: 400;
+    color: black;
+    width: 180px;
+    padding: 10px;
+}
+.tes_main .left a{
+    display: inline-block;
+    text-decoration: none;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    color: #FFFFFF;
+    background-color: #0CBBC7;
+    padding: 10px 20px;
+    margin-top: 40px;
+    margin-left: 10px;
+}
+.tes_main .right{
+    width: 50%;
+    margin-bottom: 100px;
+}
+
+
+/* THIS IS SOLUTION AREA CSS   */
+
+.solution{
+    max-width: 1440px;
+    margin-top: 100px;
+    border-bottom: 1px solid gainsboro;
+}
+
+.solution .sol_main{
+    max-width: 1440px;
+    display: flex;
+    margin-bottom: 75px;
+}
+
+.solution .sol_main .left1{
+    width: 50%;
+}
+.solution .sol_main .left1 h2{
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 28px;
+    font-weight: 400;
+    color: black;
+    width: 286px;
+    margin-left: 50px;
+    margin-top: 150px;
+}
+.solution .sol_main .left1 p{
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: #676767;
+    width: 359px;
+    margin-left: 50px;
+    margin-top: 15px;
+}
+.solution .sol_main .left1 a{
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    color: #FFFFFF;
+    text-decoration: none;
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #0CBBC7;
+    margin-top: 33px;
+    margin-left: 50px;
+}
+.solution .sol_main .left1 .left1_a1{
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    color: #0CBBC7;
+    text-decoration: none;
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: white;
+    border: 1px solid #0CBBC7;
+}
+.solution .sol_main .right1{
+    width: 50%;
+}
+
+/* THIS RESOURCE AREA CSS SECTION */
+
+.resource{
+    max-width: 1140px;
+    margin-top: 100px;
+}
+
+.resource .res_main{
+    display: flex;
+    gap: 30px;
+    height: 560px;
+}
+.resource h2 span{
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 10px;
+    font-weight: 700;
+    padding: 6px 10px;
+    background-color: #EFFEFF;
+    color: #0CBBC7;
+    border-radius: 60px;
+    margin-left: 640px;
+}
+.resource h1{
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 28px;
+    font-weight: 400;
+    margin-left: 575px;
+    padding: 15px;
+}
+
+.resource .res_main .item{
+    margin-left: 35px;
+    height: 533px;
+    width: 32%;
+    border-radius: 4px;
+    box-shadow: 2px 3px 8px 3px rgba(0,0,0,0.31);
+-webkit-box-shadow: 2px 3px 8px 3px rgba(0,0,0,0.31);
+-moz-box-shadow: 2px 3px 8px 3px rgba(0,0,0,0.31);
+background-color: #FFFFFF;
+}
+.resource .res_main .item img{
+    padding: 32px 38px;
+}
+.resource .res_main .item h3{
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    width: 280px;
+    margin-left: 32px;
+    color: #000000;
+    margin-bottom: 11px;
+}
+.resource .res_main .item .pa1{
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    width: 280px;
+    margin-left: 32px;
+    color: #676767;
+    margin-bottom: 30px;
+}
+.resource .res_main .item .pa2{
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    width: 280px;
+    margin-left: 32px;
+    color: #676767;
+}
+.resource .res_main .item a{
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    text-decoration: none;
+    margin-left: 32px;
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #0CBBC7;
+    color: #FFFFFF;
+    margin-top: 45px;
+}
+.resource .bg{
+    height: 500px;
+    background-color: #EDFEFF;
+    width: 1440px;
+    margin-top: -379px;
+}
+
+
 /* THIS FOOTER SECTION CSS */
+
+.fo_fig {
+    width: 1440px;
+    height: 700px;
+}
+.fo_fig .fo_main{
+    width: 1440px;
+    display: flex;
+    height: 500px;
+    background-color: #000000;
+    border-bottom: 1px solid gainsboro;
+}
+.fo_fig .fo_main .i1{
+    width: 50%;
+    padding-top: 200px;
+    padding-left: 50px;
+}
+.fo_fig .fo_main .i2{
+    width: 50%;
+    display: flex;
+    gap: 150px;
+}
+
+/* THIS FOOTER ITEM FOR I2-IT1 CSS  */
+
+.fo_fig .fo_main .i2 .i2_it1 h2{
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    color: #FFFFFF;
+    padding-top: 50px;
+}
+.fo_fig .fo_main .i2 .i2_it1 ul{
+    list-style: none;
+}
+.fo_fig .fo_main .i2 .i2_it1 ul a{
+    text-decoration: none;
+    color: #7C7C7C;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    padding-top: 40px;
+    display: inline-block;
+}
+
+/* THIS FOOTER ITEM FOR I2-IT2 CSS */
+
+.fo_fig .fo_main .i2 .i2_it2 h2{
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    color: #FFFFFF;
+    padding-top: 50px;
+}
+.fo_fig .fo_main .i2 .i2_it2 ul{
+    list-style: none;   
+}
+
+.fo_fig .fo_main .i2 .i2_it2 ul a{
+    text-decoration: none;
+    color: #7C7C7C;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    padding-top: 40px;
+    display: inline-block;
+}
+
+/* THIS IS FOOTER ITEM FOR I2-IT3 CSS */
+
+.fo_fig .fo_main .i2 .i2_it3 h2{
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    color: #FFFFFF;
+    padding-top: 50px;
+}
+
+.fo_fig .fo_main .i2 .i2_it3 ul{
+    list-style: none;   
+}
+
+.fo_fig .fo_main .i2 .i2_it3 ul a{
+    text-decoration: none;
+    color: #7C7C7C;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    padding-top: 40px;
+    display: inline-block;
+}
+
+/* THIS IS FOOTER SECTION IT3 CSS AREA */
+
+.fo_fig .i3{
+    display: flex;
+    height: 200px;
+    background-color: #000000;
+    width: 1440px;
+    gap: 250px;
+}
+ .fo_fig .i3 .i3_it1 p{
+    color: #7C7C7C;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    padding-top: 40px;
+    margin-left: 25px;
+ }
+ .fo_fig .i3 .i3_it2{
+    color: #7C7C7C;
+    font-size: 28px;
+    padding-top: 40px;
+    justify-content: space-between
+ }
+ .fo_fig .i3 .i3_it3 ul{
+    list-style: none;
+    display: flex;
+    gap: 50px;
+ }
+
+ .fo_fig .i3 .i3_it3 ul a{
+    text-decoration: none;
+    color: #7C7C7C;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    padding-top: 40px;
+    display: inline-block;
+}
